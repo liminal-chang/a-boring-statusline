@@ -4,6 +4,8 @@ A single-line (well — it wraps) status bar for [Claude Code](https://claude.co
 
 It's boring on purpose. That's the feature.
 
+![a-boring-statusline](docs/screenshot.png)
+
 ```
 Opus 4.8 (1M context) │ dev │ ⎇ main ✓ │ ▓░░░░░░░ 61k/1.0m 6% │ ◇ thinking │ ⚡ high │ $1.90 │ 5h ▓▓░░░ 48% ↻ 6:30pm │ 7d ▓░░░░ 21% ↻ jun 12, 1:00am │ +382/-40
 ```
